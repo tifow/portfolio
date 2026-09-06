@@ -1,628 +1,740 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 
 <head>
   <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eng Tifow | Full-Stack & Flutter Mobile Engineer</title>
+  <meta name="description"
+    content="Portfolio of Eng.Tifow - Senior Full-Stack Software Engineer & Flutter Mobile Specialist building high-performance web, SaaS, and mobile applications.">
+  <meta name="keywords"
+    content="Eng.Tifow, Software Developer, Full-Stack Engineer, Flutter Developer, React Developer, SaaS Architect, Mogadishu Somalia Developer">
+  <meta name="author" content="Eng.Tifow">
 
-  <title>MST portfolio</title>
-  <meta content="" name="description">
-  <meta content="" name="keywords">
+  <!-- Open Graph / Meta -->
+  <meta property="og:title" content="Eng.Tifow | Full-Stack & Mobile Developer">
+  <meta property="og:description"
+    content="Explore selected enterprise SaaS systems, Flutter mobile applications, and full-stack web platforms built by Eng.Tifow.">
+  <meta property="og:image" content="assets/img/mohamed.png">
+  <meta property="og:type" content="website">
 
   <!-- Favicons -->
-  <!-- <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon"> -->
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 
-  <!-- Google Fonts -->
+  <!-- Google Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i"
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
     rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-  <!-- Template Main CSS File -->
+  <!-- Main Stylesheet -->
   <link href="assets/css/style.css" rel="stylesheet">
-
 </head>
 
 <body>
 
-  <!-- ======= Mobile nav toggle button ======= -->
-  <!-- <button type="button" class="mobile-nav-toggle d-xl-none"><i class="bi bi-list mobile-nav-toggle"></i></button> -->
-  <i class="bi bi-list mobile-nav-toggle d-lg-none"></i>
-  <!-- ======= Header ======= -->
-  <header id="header" class="d-flex flex-column justify-content-center">
+  <!-- Top Scroll Progress Bar -->
+  <div class="scroll-progress-container">
+    <div class="scroll-progress-bar" id="scroll-progress"></div>
+  </div>
 
-    <nav id="navbar" class="navbar nav-menu">
-      <ul>
-        <li><a href="#hero" class="nav-link scrollto active"><i class="bx bx-home"></i> <span>Home</span></a></li>
-        <li><a href="#about" class="nav-link scrollto"><i class="bx bx-user"></i> <span>About</span></a></li>
-        <li><a href="#resume" class="nav-link scrollto"><i class="bx bx-file-blank"></i> <span>Resume</span></a></li>
-        <li><a href="#portfolio" class="nav-link scrollto"><i class="bx bx-book-content"></i> <span>Portfolio</span></a>
-        </li>
-        <li><a href="#contact" class="nav-link scrollto"><i class="bx bx-envelope"></i> <span>Contact</span></a></li>
+  <!-- Ambient Glow Background Orbs -->
+  <div class="ambient-glow glow-1"></div>
+  <div class="ambient-glow glow-2"></div>
+  <div class="ambient-glow glow-3"></div>
+
+  <!-- Interactive Particle Background Canvas -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- Interactive Mouse Spotlight -->
+  <div class="spotlight" id="spotlight"></div>
+
+  <!-- ======= Floating Header / Navigation ======= -->
+  <header class="header">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-badge">T</span>
+        <span>Tifow<span class="text-gradient">.dev</span></span>
+      </a>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#hero" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#resume" class="nav-link">Experience</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
       </ul>
-    </nav><!-- .nav-menu -->
 
-  </header><!-- End Header -->
-
-  <!-- ======= Hero Section ======= -->
-  <section id="hero" class="d-flex flex-column justify-content-center">
-    <div class="container" data-aos="zoom-in" data-aos-delay="100">
-      <h1>Mohamed Tifow</h1>
-      <p>I'm a <span class="typed" data-typed-items="Software Developer"></span></p>
-      <div class="social-links">
-        <a href="https://www.facebook.com/mohamed.siyaad.142" target="_blank" class="facebook"><i
-            class="bx bxl-facebook"></i></a>
-        <a href="https://www.linkedin.com/in/mohamed-siad-tifow-77614a377/" target="_blank" class="instagram"><i class="bx bxl-linkedin"></i></a>
+      <div class="nav-actions">
+        <button class="theme-toggle-btn" id="theme-toggle" title="Toggle Theme" aria-label="Toggle Theme">
+          <i class="bi bi-sun-fill"></i>
+        </button>
+        <a href="#contact" class="btn btn-primary btn-sm">Let's Talk</a>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+          <i class="bi bi-list"></i>
+        </button>
       </div>
     </div>
-  </section><!-- End Hero -->
+  </header>
 
-  <main id="main">
+  <main>
+    <!-- ======= Hero Section ======= -->
+    <section id="hero" class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-text-col">
+            <div class="hero-badge-wrap">
+              <span class="status-badge">
+                <span class="status-dot"></span>
+                Open to freelance work & full-time opportunities
+              </span>
+            </div>
 
-    <!-- ======= About Section ======= -->
-    <section id="about" class="about">
-      <div class="container" data-aos="fade-up">
+            <h1 class="hero-title">
+              Hi, I'm <span class="text-gradient">Eng. Tifow</span>
+            </h1>
 
-        <div class="section-title">
-          <h2>About</h2>
-          <p>I am a Software Developer with a passion for designing and building impactful software solutions. Since
-            2020, I have been dedicated to developing applications that are both efficient and user-friendly.
+            <div class="hero-subtitle">
+              <span>I specialize in</span>
+              <span class="typed-text" id="typed-text"></span>
+            </div>
 
-            I specialize in modern technologies and frameworks, focusing on creating scalable and innovative solutions
-            that meet the needs of users and organizations. With a strong problem-solving mindset and a commitment to
-            continuous improvement, I strive to make a meaningful contribution to the world of technology.</p>
-        </div>
-
-        <div class="row">
-          <div class="col-lg-4">
-            <img src="assets/img/mohamed.png" class="img-fluid rounded" alt="">
-          </div>
-          <div class="col-lg-8 pt-4 pt-lg-0 content">
-            <h3>Software Developer</h3>
-            <p class="fst-italic">
-              Web and Mobile Development are two of my favorite skills to work with, as they perfectly align with my
-              passion for technology. I genuinely enjoy creating dynamic and user-friendly applications, and my
-              enthusiasm for these fields continues to fuel my drive to learn and grow every day.
+            <p class="hero-description">
+              I build things that work — web apps, mobile apps, and business systems that real people actually use.
+              Started coding in 2020 and haven't stopped since.
             </p>
-            <div class="row pt-4">
-              <div class="col-lg-6">
-                <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Degree:</strong> <span>batchelor in Computer Science
-                    </span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <span>mohamednor@gmail.com</span>
-                  </li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>experience:</strong> <span>2020 - Current</span></li>
-                </ul>
-              </div>
-              <div class="col-lg-6">
-                <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Phone:</strong> <span>+252 615455912</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>City:</strong> <span>Somalia, Mogadishu</span></li>
 
-                  <li><i class="bi bi-chevron-right"></i> <strong>Freelance:</strong> <span>Available</span></li>
-                </ul>
+            <div class="hero-cta">
+              <a href="#projects" class="btn btn-primary btn-lg">
+                <span>View Selected Work</span>
+                <i class="bi bi-arrow-right"></i>
+              </a>
+              <a href="#contact" class="btn btn-secondary btn-lg">
+                <i class="bi bi-chat-dots-fill"></i>
+                <span>Get In Touch</span>
+              </a>
+            </div>
+
+            <div class="hero-tech-pills">
+              <span class="tech-pill-label">Core Stack:</span>
+              <span class="tech-pill"><i class="bi bi-code-slash text-gradient"></i> React / Next.js</span>
+              <span class="tech-pill"><i class="bi bi-phone text-gradient-cyan"></i> Flutter & Dart</span>
+              <span class="tech-pill"><i class="bi bi-hdd-network text-gradient-emerald"></i> Node.js</span>
+              <span class="tech-pill"><i class="bi bi-database"></i> PostgreSQL & MySQL</span>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-avatar-card">
+              <img src="assets/img/mohamed.png" alt="Mohamed Siad Tifow" class="avatar-img">
+              <div class="avatar-overlay"></div>
+            </div>
+
+            <!-- Floating Glass Badges -->
+            <div class="floating-badge badge-top-right">
+              <div class="badge-icon icon-blue">
+                <i class="bi bi-stars"></i>
+              </div>
+              <div class="badge-text">
+                <span class="badge-title">Experience</span>
+                <span class="badge-value">4+ Years Pro</span>
+              </div>
+            </div>
+
+            <div class="floating-badge badge-bottom-left">
+              <div class="badge-icon icon-purple">
+                <i class="bi bi-code-square"></i>
+              </div>
+              <div class="badge-text">
+                <span class="badge-title">Portfolio</span>
+                <span class="badge-value">60+ Projects</span>
               </div>
             </div>
           </div>
         </div>
 
+        <!-- Metrics / Stats Banner -->
+        <div class="stats-banner">
+          <div class="stats-grid">
+            <div class="stat-item">
+              <div class="stat-icon">
+                <i class="bi bi-briefcase-fill"></i>
+              </div>
+              <div class="stat-info">
+                <div class="stat-number" data-count="4" data-suffix="+">4<span>+</span></div>
+                <div class="stat-label">Years of Experience</div>
+              </div>
+            </div>
+
+            <div class="stat-item">
+              <div class="stat-icon">
+                <i class="bi bi-grid-fill"></i>
+              </div>
+              <div class="stat-info">
+                <div class="stat-number" data-count="60" data-suffix="+">60<span>+</span></div>
+                <div class="stat-label">Completed Projects</div>
+              </div>
+            </div>
+
+            <div class="stat-item">
+              <div class="stat-icon">
+                <i class="bi bi-layers-fill"></i>
+              </div>
+              <div class="stat-info">
+                <div class="stat-number" data-count="15" data-suffix="+">15<span>+</span></div>
+                <div class="stat-label">Enterprise & SaaS Systems</div>
+              </div>
+            </div>
+
+            <div class="stat-item">
+              <div class="stat-icon">
+                <i class="bi bi-people-fill"></i>
+              </div>
+              <div class="stat-info">
+                <div class="stat-number" data-count="30" data-suffix="+">30<span>+</span></div>
+                <div class="stat-label">Clients Worked With</div>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
-    </section><!-- End About Section -->
+    </section>
 
-    <!-- ======= Facts Section ======= -->
-    <section id="facts" class="facts">
-      <div class="container" data-aos="fade-up">
-
-        <div class="section-title">
-          <h2>Facts</h2>
-          <p>I specialize in web and mobile development, creating innovative and user-focused solutions. My passion for
-            technology drives me to build seamless experiences that turn ideas into reality.</p>
+    <!-- ======= About Bento Grid Section ======= -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="bi bi-person-fill"></i> About Me</span>
+          <h2 class="section-title">Building Software Since <span class="text-gradient">2020</span></h2>
+          <p class="section-desc">A developer from Mogadishu who genuinely enjoys the craft.</p>
         </div>
 
-        <div class="row">
-
-          <div class="col-lg-4 col-md-6 mt-5 mt-md-0">
-            <div class="count-box">
-              <i class="bi bi-journal-richtext"></i>
-              <span data-purecounter-start="0" data-purecounter-end="60" data-purecounter-duration="1"
-                class="purecounter"></span>
-              <p>Projects</p>
+        <div class="bento-grid">
+          <!-- Bio Card -->
+          <div class="bento-card bento-bio">
+            <h3 class="bento-title"><i class="bi bi-terminal-fill"></i> My Story</h3>
+            <p class="bento-text">
+              I'm Eng. Tifow — a software engineer based in Mogadishu, Somalia. I started coding in 2020 out of pure
+              curiosity and it quickly became my main thing. I've built everything from hospital systems used daily by
+              medical staff to Flutter apps published for real users.
+            </p>
+            <p class="bento-text">
+              I work across the full stack — React on the front, Node.js or PHP/Laravel on the back, and Flutter for
+              mobile. I care about writing clean code that's easy to maintain, not just code that works today.
+            </p>
+            <div class="hero-cta" style="margin-bottom: 0;">
+              <a href="#contact" class="btn btn-primary btn-sm">Work with me</a>
             </div>
           </div>
 
-          <div class="col-lg-4 col-md-6 mt-5 mt-lg-0">
-            <div class="count-box">
-              <i class="bi bi-headset"></i>
-              <span data-purecounter-start="0" data-purecounter-end="4" data-purecounter-duration="1"
-                class="purecounter"></span>
-              <p>Years of Experience</p>
+          <!-- Location & Live Time Card -->
+          <div class="bento-card bento-status">
+            <div>
+              <h3 class="bento-title"><i class="bi bi-geo-alt-fill"></i> Based In</h3>
+              <p class="bento-text">Mogadishu, Somalia — working remotely with clients across Africa and beyond.</p>
+            </div>
+
+            <div class="clock-widget">
+              <div class="clock-header">
+                <span><i class="bi bi-clock-history"></i> Local Time (Somalia)</span>
+                <span class="clock-tz">GMT+3 (EAT)</span>
+              </div>
+              <div class="clock-time" id="somalia-clock">--:--:-- --</div>
             </div>
           </div>
 
-          <div class="col-lg-4 col-md-6 mt-5 mt-lg-0">
-            <div class="count-box">
-              <i class="bi bi-award"></i>
-              <span data-purecounter-start="0" data-purecounter-end="3" data-purecounter-duration="1"
-                class="purecounter"></span>
-              <p>Aword</p>
+          <!-- Pillars Card -->
+          <div class="bento-card bento-pillars">
+            <h3 class="bento-title"><i class="bi bi-shield-check"></i> How I Work</h3>
+            <div class="pillar-list">
+              <div class="pillar-item">
+                <div class="pillar-icon"><i class="bi bi-lightning-charge-fill"></i></div>
+                <div class="pillar-info">
+                  <h5>Fast & Reliable</h5>
+                  <p>I optimize for real performance — fast page loads, efficient queries, and smooth UIs people notice.
+                  </p>
+                </div>
+              </div>
+              <div class="pillar-item">
+                <div class="pillar-icon"><i class="bi bi-boxes"></i></div>
+                <div class="pillar-info">
+                  <h5>Code That Lasts</h5>
+                  <p>I write code I'd be comfortable showing another developer, not just code that ships.</p>
+                </div>
+              </div>
             </div>
           </div>
 
+          <!-- Details Card -->
+          <div class="bento-card bento-details">
+            <h3 class="bento-title"><i class="bi bi-person-lines-fill"></i> Fast Facts</h3>
+            <div class="detail-item">
+              <span class="detail-label"><i class="bi bi-mortarboard-fill"></i> Degree:</span>
+              <span class="detail-value">B.Sc. in Computer Science</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label"><i class="bi bi-envelope-fill"></i> Email:</span>
+              <span class="detail-value">maxamednor0@gmail.com</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label"><i class="bi bi-telephone-fill"></i> Phone:</span>
+              <span class="detail-value">+252 615455912</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label"><i class="bi bi-briefcase-fill"></i> Freelance:</span>
+              <span class="detail-value text-gradient-emerald">Available</span>
+            </div>
+          </div>
 
+          <!-- Philosophy Card -->
+          <div class="bento-card bento-philosophy">
+            <h3 class="bento-title"><i class="bi bi-lightbulb-fill"></i> What I Enjoy Building</h3>
+            <p class="bento-text">
+              I genuinely enjoy the problem-solving part — especially when a complex system finally clicks together. My
+              sweet spot is building tools that simplify hard workflows.
+            </p>
+            <div class="hero-tech-pills">
+              <span class="tech-pill"><i class="bi bi-check-lg"></i> React / Next.js</span>
+              <span class="tech-pill"><i class="bi bi-check-lg"></i> Flutter Mobile</span>
+              <span class="tech-pill"><i class="bi bi-check-lg"></i> Node & Express</span>
+              <span class="tech-pill"><i class="bi bi-check-lg"></i> PHP / Laravel</span>
+              <span class="tech-pill"><i class="bi bi-check-lg"></i> MySQL & Firebase</span>
+            </div>
+          </div>
         </div>
-
       </div>
-    </section><!-- End Facts Section -->
+    </section>
 
-    <!-- ======= Skills Section ======= -->
-    <section id="skills" class="skills section-bg">
-      <div class="container" data-aos="fade-up">
-
-        <div class="section-title">
-          <h2>Skills</h2>
-          <p>Since 2020, I’ve been on an exciting journey of mastering various skills in technology. Along the way, I’ve
-            built a strong foundation in frontend and backend development, as well as mobile app development with
-            Flutter. Here’s a glimpse of the skills I’ve honed and continue to refine as I push the boundaries of
-            innovation.</p>
+    <!-- ======= Services Section ======= -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="bi bi-gear-wide-connected"></i> What I Do</span>
+          <h2 class="section-title">What I Actually <span class="text-gradient">Build</span></h2>
+          <p class="section-desc">Three areas where I spend most of my time — and where I do my best work.</p>
         </div>
 
-        <div class="row skills-content">
-
-          <div class="col-lg-6">
-
-            <div class="progress">
-              <span class="skill">Frontend <i class="val">93%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
-                </div>
-              </div>
+        <div class="services-grid">
+          <!-- Web Dev -->
+          <div class="service-card">
+            <div class="service-icon-wrap">
+              <i class="bi bi-code-slash"></i>
             </div>
-
-            <div class="progress">
-              <span class="skill">Backend <i class="val">92%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100">
-                </div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">Flutter mobile app<i class="val">89%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="89" aria-valuemin="0" aria-valuemax="100">
-                </div>
-              </div>
-            </div>
-
-          </div>
-
-          <div class="col-lg-6">
-
-            <div class="progress">
-              <span class="skill">React<i class="val">95%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100">
-                </div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">PHP<i class="val">85%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
-                </div>
-              </div>
+            <h3 class="service-title">Web Apps, Front to Back</h3>
+            <p class="service-desc">
+              I build full web apps myself — React/Next.js on the frontend, Node.js or PHP/Laravel on the backend. No
+              handing off half the work to someone else.
+            </p>
+            <div class="service-tags">
+              <span class="service-tag">React</span>
+              <span class="service-tag">Next.js</span>
+              <span class="service-tag">Node.js</span>
+              <span class="service-tag">TypeScript</span>
+              <span class="service-tag">REST APIs</span>
             </div>
           </div>
 
-        </div>
+          <!-- Mobile Apps -->
+          <div class="service-card">
+            <div class="service-icon-wrap">
+              <i class="bi bi-phone-fill"></i>
+            </div>
+            <h3 class="service-title">Flutter Mobile Apps (iOS & Android)</h3>
+            <p class="service-desc">
+              Flutter is my go-to for mobile. One codebase, two platforms, and it actually feels native. I've shipped
+              grocery apps, coffee apps, games — real users have downloaded these.
+            </p>
+            <div class="service-tags">
+              <span class="service-tag">Flutter</span>
+              <span class="service-tag">Dart</span>
+              <span class="service-tag">Firebase</span>
+              <span class="service-tag">Bloc / Provider</span>
+              <span class="service-tag">Mobile UI</span>
+            </div>
+          </div>
 
+          <!-- SaaS & Enterprise -->
+          <div class="service-card">
+            <div class="service-icon-wrap">
+              <i class="bi bi-building-fill-gear"></i>
+            </div>
+            <h3 class="service-title">Business & Management Systems</h3>
+            <p class="service-desc">
+              ERP, hospital records, school systems, farm management — I've built these for actual organizations in
+              Somalia. They're not demos, they run daily operations.
+            </p>
+            <div class="service-tags">
+              <span class="service-tag">ERP Systems</span>
+              <span class="service-tag">Hospital Suite</span>
+              <span class="service-tag">MySQL / PostgreSQL</span>
+              <span class="service-tag">PHP / Laravel</span>
+            </div>
+          </div>
+        </div>
       </div>
-    </section><!-- End Skills Section -->
+    </section>
 
-    <!-- ======= Resume Section ======= -->
-    <section id="resume" class="resume">
-      <div class="container" data-aos="fade-up">
-
-        <div class="section-title">
-          <h2>Resume</h2>
-          <p>I specialize in modern technologies and frameworks, focusing on creating scalable and innovative solutions
-            that meet the needs of users and organizations. With a strong problem-solving mindset and a commitment to
-            continuous improvement, I strive to make a meaningful contribution to the world of technology.</p>
+    <!-- ======= Skills Matrix Section ======= -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="bi bi-cpu-fill"></i> Tech Stack</span>
+          <h2 class="section-title">Tools I Actually <span class="text-gradient">Use</span></h2>
+          <p class="section-desc">The technologies I use regularly — not a list padded to look impressive.</p>
         </div>
 
-        <div class="row">
-          <div class="col-lg-6">
-            <h3 class="resume-title">Sumary</h3>
-            <div class="resume-item pb-0">
-              <h4>Mohamed Siyaad</h4>
-              <p><em>Web Developer and Mobile Developer is one of My favorite Skill I love to work or Something else,
-                  becouse it's my Passion To stady this Two and to work with it</em></p>
-              <ul>
-                <li>Somalia,Mogadishu</li>
-                <li>(+252) 615455912</li>
-              </ul>
-            </div>
-          </div>
-          <div class="col-lg-6">
-            <h3 class="resume-title">Web or App Developement</h3>
-            <div class="resume-item">
-              <h4>Web Developement</h4>
-              <h5>2021 - Present</h5>
-              <ul>
-                <li>Leaning Web Developement is one of the Most importent thing at this moment.</li>
-                <li>and Web Developement is The first way to become or to get another skills as a Developer</li>
-              </ul>
-            </div>
-          </div>
+        <div class="skills-tabs">
+          <button class="tab-btn active" data-category="all">All Tech</button>
+          <button class="tab-btn" data-category="frontend">Frontend & UI</button>
+          <button class="tab-btn" data-category="backend">Backend & DB</button>
+          <button class="tab-btn" data-category="mobile">Flutter & Mobile</button>
         </div>
 
+        <div class="skills-container" id="skills-container">
+          <!-- Dynamically populated via JS -->
+        </div>
       </div>
-    </section><!-- End Resume Section -->
+    </section>
 
-    <!-- ======= Portfolio Section ======= -->
-    <section id="portfolio" class="portfolio section-bg">
-      <div class="container" data-aos="fade-up">
-
-        <div class="section-title">
-          <h2>Portfolio</h2>
-          <p>Here it Some of My Projects</p>
+    <!-- ======= Projects Showcase Section ======= -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="bi bi-folder-check"></i> My Work</span>
+          <h2 class="section-title">Things I've <span class="text-gradient">Built</span></h2>
+          <p class="section-desc">A selection of projects — some for clients, some personal experiments, all written by
+            me.</p>
         </div>
 
-        <div class="row">
-          <div class="col-lg-12 d-flex justify-content-center" data-aos="fade-up" data-aos-delay="100">
-            <ul id="portfolio-flters">
-              <li data-filter="*" class="filter-active">All</li>
-              <li data-filter=".filter-app">App</li>
-              <li data-filter=".filter-web">Web</li>
-              <li data-filter=".filter-saas">SAAS Systems</li>
-            </ul>
-          </div>
+        <div class="portfolio-filter-bar">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="saas">SaaS & Enterprise</button>
+          <button class="filter-btn" data-filter="app">Mobile Apps (Flutter)</button>
+          <button class="filter-btn" data-filter="web">Web Applications</button>
         </div>
 
-        <div class="row portfolio-container" data-aos="fade-up" data-aos-delay="200">
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-            <div class="portfolio-wrap">
-              <img src="assets/img/garocry.jpg" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>garocry App</h4>
-                <p>garocry Application</p>
-                <div class="portfolio-links">
-                  <a href="assets/img/garocry.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox"><i
-                      class="bx bx-plus"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-saas">
-            <div class="portfolio-wrap">
-              <img src="assets/img/erp.jpg" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>ERP System</h4>
-                <p>ERP System</p>
-                <div class="portfolio-links">
-                  <a href="assets/img/erp.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox"><i
-                      class="bx bx-plus"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-4 col-md-6 portfolio-item filter-saas">
-            <div class="portfolio-wrap">
-              <img src="assets/img/school.jpg" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>School System</h4>
-                <p>School System</p>
-                <div class="portfolio-links">
-                  <a href="assets/img/school.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox"><i
-                      class="bx bx-plus"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-4 col-md-6 portfolio-item filter-saas">
-            <div class="portfolio-wrap">
-              <img src="assets/img/farm img.png" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>Farm Managment System</h4>
-                <p>Farm Managment System</p>
-                <div class="portfolio-links">
-                  <a href="assets/img/farm img.png" data-gallery="portfolioGallery" class="portfolio-lightbox"><i
-                      class="bx bx-plus"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-4 col-md-6 portfolio-item filter-saas">
-            <div class="portfolio-wrap">
-              <img src="assets/img/hospital.png" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>Hospital Managment System</h4>
-                <p>Hospital Managment System</p>
-                <div class="portfolio-links">
-                  <a href="assets/img/hospital.png" data-gallery="portfolioGallery" class="portfolio-lightbox"><i
-                      class="bx bx-plus"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-4 col-md-6 portfolio-item filter-saas">
-            <div class="portfolio-wrap">
-              <img src="assets/img/dentist.png" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>Dentist Managment System</h4>
-                <p>Dentist Managment System</p>
-                <div class="portfolio-links">
-                  <a href="assets/img/dentist.png " data-gallery="portfolioGallery" class="portfolio-lightbox"><i
-                      class="bx bx-plus"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-web">
-            <div class="portfolio-wrap">
-              <img src="assets/img/inventory-img.jpg" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>Inventory System</h4>
-                <p>Inventory website</p>
-                <div class="portfolio-links">
-                  <a href="assets/img/inventory-img.jpg " data-gallery="portfolioGallery" class="portfolio-lightbox"><i
-                      class="bx bx-plus"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-web">
-            <div class="portfolio-wrap">
-              <img src="assets/img/hospital.jpg" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>Hospital Appointment System</h4>
-                <p>hospital Appointment Web</p>
-                <div class="portfolio-links">
-                  <a href="assets/img/hospital.jpg " data-gallery="portfolioGallery" class="portfolio-lightbox"><i
-                      class="bx bx-plus"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-            <div class="portfolio-wrap">
-              <img src="assets/img/ludo.jpg" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>ludo App</h4>
-                <p>ludo Application</p>
-                <div class="portfolio-links">
-                  <a href="assets/img/ludo.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox"><i
-                      class="bx bx-plus"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-web">
-            <div class="portfolio-wrap">
-              <img src="assets/img/real estate.jpg" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>Real Estate System</h4>
-                <p>Real Estate web</p>
-                <div class="portfolio-links">
-                  <a href="assets/img/real estate.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox"><i
-                      class="bx bx-plus"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-            <div class="portfolio-wrap">
-              <img src="assets/img/coffe.jpg" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>Coffee App</h4>
-                <p>Coffe Application</p>
-                <div class="portfolio-links">
-                  <a href="assets/img/coffe.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox"><i
-                      class="bx bx-plus"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-4 col-md-6 portfolio-item filter-web">
-            <div class="portfolio-wrap">
-              <img src="assets/img/e-leanin.jpg" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>E-leaning System</h4>
-                <p>E-leaning web</p>
-                <div class="portfolio-links">
-                  <a href="assets/img/e-leanin.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox"><i
-                      class="bx bx-plus"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-
+        <div class="projects-grid" id="projects-grid">
+          <!-- Dynamically populated via JS -->
         </div>
-
       </div>
-    </section><!-- End Portfolio Section -->
+    </section>
+
+    <!-- ======= Interactive Code Showcase & Testimonial Section ======= -->
+    <section class="section">
+      <div class="container">
+        <div class="showcase-grid">
+          <!-- Code Window — ERP System snippet (real backend logic) -->
+          <div class="code-window">
+            <div class="code-window-header">
+              <div class="window-dots">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <div class="window-title">erp/reports/ProfitLoss.php</div>
+              <div><i class="bi bi-file-earmark-code text-muted"></i></div>
+            </div>
+            <pre class="code-body"><code><span class="code-comment">// ERP System — Profit & Loss report logic</span>
+<span class="code-keyword">public function</span> <span class="code-func">getProfitLoss</span>(<span class="code-prop">$from</span>, <span class="code-prop">$to</span>) {
+  <span class="code-prop">$revenue</span> = <span class="code-func">DB</span>::<span class="code-func">table</span>(<span class="code-string">'invoices'</span>)
+    -><span class="code-func">whereBetween</span>(<span class="code-string">'paid_at'</span>, [<span class="code-prop">$from</span>, <span class="code-prop">$to</span>])
+    -><span class="code-func">where</span>(<span class="code-string">'status'</span>, <span class="code-string">'paid'</span>)
+    -><span class="code-func">sum</span>(<span class="code-string">'total_amount'</span>);
+
+  <span class="code-prop">$expenses</span> = <span class="code-func">DB</span>::<span class="code-func">table</span>(<span class="code-string">'expenses'</span>)
+    -><span class="code-func">whereBetween</span>(<span class="code-string">'expense_date'</span>, [<span class="code-prop">$from</span>, <span class="code-prop">$to</span>])
+    -><span class="code-func">sum</span>(<span class="code-string">'amount'</span>);
+
+  <span class="code-keyword">return</span> [
+    <span class="code-string">'revenue'</span>  => <span class="code-prop">$revenue</span>,
+    <span class="code-string">'expenses'</span> => <span class="code-prop">$expenses</span>,
+    <span class="code-string">'net'</span>      => <span class="code-prop">$revenue</span> - <span class="code-prop">$expenses</span>,
+  ];
+}</code></pre>
+          </div>
+
+          <!-- Quote / Philosophy Card -->
+          <div class="quote-card">
+            <div class="quote-icon"><i class="bi bi-quote"></i></div>
+            <p class="quote-text">
+              "I got into coding because I wanted to build something real. Somalia needed local tech people. Still does.
+              That's what keeps me going."
+            </p>
+            <div class="quote-author">
+              <div class="author-avatar">T</div>
+              <div class="author-info">
+                <h6>Eng. Tifow</h6>
+                <span>Full-Stack & Flutter Engineer · Mogadishu</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= Resume / Experience Timeline ======= -->
+    <section id="resume" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="bi bi-file-earmark-person-fill"></i> Career Timeline</span>
+          <h2 class="section-title">Experience & <span class="text-gradient">Education</span></h2>
+          <p class="section-desc">Key professional milestones and academic background.</p>
+        </div>
+
+        <div class="timeline">
+          <!-- Timeline Item 1 -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <h4 class="timeline-role">Full-Stack & Mobile Software Engineer</h4>
+                <span class="timeline-badge">2021 — Present</span>
+              </div>
+              <h5 class="timeline-company">Independent & Enterprise Projects</h5>
+              <p class="timeline-desc">
+                Architecting, deploying, and maintaining enterprise web systems (ERP, Hospital, Farm Management) and
+                multi-platform mobile applications using Flutter, React, Next.js, Node.js, and PostgreSQL/MySQL.
+              </p>
+            </div>
+          </div>
+
+          <!-- Timeline Item 2 -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <h4 class="timeline-role">Bachelor of Science in Computer Science</h4>
+                <span class="timeline-badge">2020 — 2024</span>
+              </div>
+              <h5 class="timeline-company">University Degree</h5>
+              <p class="timeline-desc">
+                Graduated with deep foundations in data structures, algorithms, database management systems, software
+                architecture, and network security.
+              </p>
+            </div>
+          </div>
+
+          <!-- Timeline Item 3 -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <h4 class="timeline-role">Junior Web & Mobile Developer</h4>
+                <span class="timeline-badge">2020 — 2021</span>
+              </div>
+              <h5 class="timeline-company">Freelance & Tech Startups</h5>
+              <p class="timeline-desc">
+                Developed responsive web interfaces, implemented REST API integrations, and built interactive mobile
+                features for local commercial clients.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <!-- ======= Contact Section ======= -->
-    <section id="contact" class="contact">
-      <div class="container" data-aos="fade-up">
-
-        <div class="section-title">
-          <h2>Contact</h2>
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="bi bi-envelope-paper-fill"></i> Get in Touch</span>
+          <h2 class="section-title">Let's Discuss Your Next <span class="text-gradient">Project</span></h2>
+          <p class="section-desc">Have a question, a project inquiry, or want to collaborate? Drop me a line below.</p>
         </div>
 
-        <div class="row mt-1">
+        <div class="contact-grid">
+          <!-- Info Column -->
+          <div class="contact-info-card">
+            <div>
+              <h3 class="bento-title"><i class="bi bi-chat-square-text-fill"></i> Contact Details</h3>
+              <p class="bento-text">
+                Feel free to contact me via email, phone, or any of the social platforms below. I respond promptly
+                within 24 hours.
+              </p>
 
-          <div class="col-lg-4">
-            <div class="info">
-              <div class="address">
-                <i class="bi bi-geo-alt"></i>
-                <h4>Location:</h4>
-                <p>Somalia, Mogadishu</p>
+              <div class="contact-direct-list">
+                <!-- Location -->
+                <div class="contact-direct-item">
+                  <div class="direct-icon-text">
+                    <div class="direct-icon"><i class="bi bi-geo-alt-fill"></i></div>
+                    <div class="direct-meta">
+                      <h6>Location</h6>
+                      <p>Mogadishu, Somalia</p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Email -->
+                <div class="contact-direct-item">
+                  <div class="direct-icon-text">
+                    <div class="direct-icon"><i class="bi bi-envelope-fill"></i></div>
+                    <div class="direct-meta">
+                      <h6>Email Address</h6>
+                      <p>maxamednor0@gmail.com</p>
+                    </div>
+                  </div>
+                  <button class="copy-btn" data-copy="maxamednor0@gmail.com" title="Copy Email">
+                    <i class="bi bi-clipboard"></i>
+                  </button>
+                </div>
+
+                <!-- Phone -->
+                <div class="contact-direct-item">
+                  <div class="direct-icon-text">
+                    <div class="direct-icon"><i class="bi bi-telephone-fill"></i></div>
+                    <div class="direct-meta">
+                      <h6>Direct Call / WhatsApp</h6>
+                      <p>+252 615455912</p>
+                    </div>
+                  </div>
+                  <button class="copy-btn" data-copy="+252615455912" title="Copy Phone">
+                    <i class="bi bi-clipboard"></i>
+                  </button>
+                </div>
               </div>
-
-              <div class="email">
-                <i class="bi bi-envelope"></i>
-                <h4>Email:</h4>
-                <p>maxamednor0@gmail.com</p>
-              </div>
-
-              <div class="phone">
-                <i class="bi bi-phone"></i>
-                <h4>Call:</h4>
-                <p>+252 615455912</p>
-              </div>
-
             </div>
 
+            <!-- Social Links -->
+            <div class="social-links-wrap">
+              <a href="https://www.linkedin.com/in/mohamed-siad-tifow-77614a377/" target="_blank"
+                rel="noopener noreferrer" class="social-pill" title="LinkedIn">
+                <i class="bi bi-linkedin"></i>
+              </a>
+              <a href="https://wa.me/252615455912" target="_blank" rel="noopener noreferrer" class="social-pill"
+                title="WhatsApp">
+                <i class="bi bi-whatsapp"></i>
+              </a>
+              <a href="https://www.facebook.com/mohamed.siyaad.142" target="_blank" rel="noopener noreferrer"
+                class="social-pill" title="Facebook">
+                <i class="bi bi-facebook"></i>
+              </a>
+              <a href="mailto:maxamednor0@gmail.com" class="social-pill" title="Email Me">
+                <i class="bi bi-envelope-fill"></i>
+              </a>
+            </div>
           </div>
 
-<!--           <div class="col-lg-8 mt-5 mt-lg-0">
-            <form action="https://formsubmit.co/maxamednor0@gmail.com" method="POST">
-              <div class="row">
-                <div class="col-md-6 form-group">
-                  <input type="text" name="name" class="form-control" id="name" placeholder="Your Name" required>
+          <!-- Form Column -->
+          <div class="contact-form-card">
+            <h3 class="bento-title" style="margin-bottom: 1.5rem;"><i class="bi bi-send-fill"></i> Send a Direct Message
+            </h3>
+
+            <form action="https://formsubmit.co/maxamednor0@gmail.com" method="POST" id="contact-form">
+              <input type="hidden" name="_captcha" value="false">
+              <input type="hidden" name="_template" value="table">
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name" class="form-label">Your Name</label>
+                  <input type="text" id="name" name="name" class="form-control" placeholder="e.g. John Doe" required>
                 </div>
-                <div class="col-md-6 form-group mt-3 mt-md-0">
-                  <input type="email" class="form-control" name="email" id="email" placeholder="Your Email" required>
+                <div class="form-group">
+                  <label for="email" class="form-label">Your Email</label>
+                  <input type="email" id="email" name="email" class="form-control" placeholder="john@example.com"
+                    required>
                 </div>
               </div>
-              <div class="form-group mt-3">
-                <input type="text" class="form-control" name="subject" id="subject" placeholder="Subject" required>
+
+              <div class="form-group">
+                <label for="subject" class="form-label">Subject</label>
+                <input type="text" id="subject" name="subject" class="form-control"
+                  placeholder="Project Inquiry / Job Opportunity" required>
               </div>
-              <div class="form-group mt-3">
-                <textarea class="form-control" name="message" rows="5" id="message" placeholder="Message"
-                  required></textarea>
+
+              <div class="form-group">
+                <label for="message" class="form-label">Message</label>
+                <textarea id="message" name="message" class="form-control"
+                  placeholder="Tell me about your project or inquiry..." required></textarea>
               </div>
-              <div class="text-center my-3">
-                <button type="submit" class="btn btn-primary rounded-5 p-3">Send Message</button>
-              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg" id="submit-btn" style="width: 100%;">
+                <span>Send Message</span>
+                <i class="bi bi-send-fill ms-2"></i>
+              </button>
+
+              <div id="form-alert" class="status-alert"></div>
             </form>
           </div>
- -->
- <div class="col-lg-8 mt-5 mt-lg-0">
-  <form action="https://formsubmit.co/maxamednor0@gmail.com" method="POST" id="contactForm">
-    <!-- Disable redirect after form submission -->
-    <input type="hidden" name="_redirect" value="javascript:void(0);">
-    <input type="hidden" name="_captcha" value="false">
-
-    <div class="row">
-      <div class="col-md-6 form-group">
-        <input type="text" name="name" class="form-control" id="name" placeholder="Your Name" required>
+        </div>
       </div>
-      <div class="col-md-6 form-group mt-3 mt-md-0">
-        <input type="email" class="form-control" name="email" id="email" placeholder="Your Email" required>
+    </section>
+  </main>
+
+  <!-- ======= Project Detail Modal ======= -->
+  <div class="modal-overlay" id="project-modal" aria-modal="true" role="dialog">
+    <div class="modal-content-card">
+      <button class="modal-close-btn" id="modal-close" aria-label="Close Project Modal">
+        <i class="bi bi-x-lg"></i>
+      </button>
+
+      <div class="modal-image-wrap">
+        <img src="" alt="" class="modal-image" id="modal-img">
       </div>
-    </div>
-    <div class="form-group mt-3">
-      <input type="text" class="form-control" name="subject" id="subject" placeholder="Subject" required>
-    </div>
-    <div class="form-group mt-3">
-      <textarea class="form-control" name="message" rows="5" id="message" placeholder="Message" required></textarea>
-    </div>
-    <div class="text-center my-3">
-      <button type="submit" class="btn btn-primary rounded-5 p-3">Send Message</button>
-    </div>
-  </form>
 
-  <!-- Success or error message -->
-  <div id="statusMessage" style="display: none; margin-top: 20px; padding: 15px; border-radius: 5px;"></div>
-</div>
+      <div class="modal-details">
+        <div class="modal-category-tag" id="modal-cat">Category</div>
+        <h3 class="modal-project-title" id="modal-title">Project Title</h3>
+        <p class="modal-project-desc" id="modal-desc">Detailed explanation of the project architecture and features.</p>
 
-<script>
-  document.getElementById("contactForm").addEventListener("submit", function (e) {
-    e.preventDefault(); // Prevent default form submission behavior
+        <h4 style="font-size: 1.1rem; margin-bottom: 0.75rem;"><i class="bi bi-check2-square text-gradient me-2"></i>
+          Key Highlights & Features</h4>
+        <ul class="modal-features-list" id="modal-features">
+          <!-- Populated dynamically -->
+        </ul>
 
-    const form = e.target;
-    const statusMessage = document.getElementById("statusMessage");
-
-    // Perform the submission using FormSubmit
-    fetch(form.action, {
-      method: "POST",
-      body: new FormData(form),
-    })
-      .then((response) => {
-        if (response.ok) {
-          // Update and style the success message
-          statusMessage.style.display = "block";
-          statusMessage.style.color = "#155724";
-          statusMessage.style.backgroundColor = "#d4edda";
-          statusMessage.style.border = "1px solid #c3e6cb";
-          statusMessage.innerText = "✅ Your message has been sent successfully! Thank you for contacting us.";
-
-          // Clear form inputs
-          form.reset();
-        } else {
-          // Update and style the error message
-          statusMessage.style.display = "block";
-          statusMessage.style.color = "#721c24";
-          statusMessage.style.backgroundColor = "#f8d7da";
-          statusMessage.style.border = "1px solid #f5c6cb";
-          statusMessage.innerText = "❌ Failed to send your message. Please try again later.";
-        }
-      })
-      .catch((error) => {
-        // Handle network errors or unexpected issues
-        statusMessage.style.display = "block";
-        statusMessage.style.color = "#721c24";
-        statusMessage.style.backgroundColor = "#f8d7da";
-        statusMessage.style.border = "1px solid #f5c6cb";
-        statusMessage.innerText = "❌ An error occurred. Please check your connection and try again.";
-      });
-  });
-</script>
-
-
+        <h4 style="font-size: 1.1rem; margin-bottom: 0.75rem;"><i class="bi bi-tools text-gradient-cyan me-2"></i>
+          Technologies Used</h4>
+        <div class="modal-tags-wrap" id="modal-tags">
+          <!-- Populated dynamically -->
         </div>
 
-      </div>
-    </section><!-- End Contact Section -->
-
-  </main><!-- End #main -->
-
-  <!-- ======= Footer ======= -->
-  <footer id="footer">
-    <div class="container">
-      <h3>Mohamed Tifow</h3>
-      <p>Thanks Friend for visiting My PortFolio and you want to ask or tell me some thing fill contect form.</p>
-      <div class="social-links">
-        <a href="https://www.facebook.com/mohamed.siyaad.142" target="_blank" class="facebook"><i
-            class="bx bxl-facebook"></i></a>
-        <a href="https://www.linkedin.com/in/mohamed-siad-tifow-77614a377/" target="_blank" class="instagram"><i class="bx bxl-linkedin"></i></a>
+        <div class="modal-actions">
+          <a href="#contact" class="btn btn-primary btn-sm"
+            onclick="document.getElementById('project-modal').classList.remove('active'); document.body.style.overflow='auto';">
+            Inquire About Similar Project <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
       </div>
     </div>
-  </footer><!-- End Footer -->
-  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i
-      class="bi bi-arrow-up-short"></i></a>
+  </div>
 
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="assets/vendor/typed.js/typed.umd.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-  <!-- <script src="assets/vendor/php-email-form/validate.js"></script> -->
+  <!-- ======= Footer ======= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-logo">
+          <span class="logo-badge">T</span>
+          <span>Tifow</span>
+        </div>
 
-  <!-- Template Main JS File -->
+        <ul class="footer-nav">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Eng.Tifow. Crafted with passion and modern web standards.</p>
+        <p><i class="bi bi-code-slash text-gradient"></i> Built with clean Web Technologies</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Floating Button -->
+  <button class="back-to-top" id="back-to-top" title="Scroll to Top" aria-label="Scroll to top">
+    <i class="bi bi-arrow-up-short"></i>
+  </button>
+
+  <!-- Main JavaScript File -->
   <script src="assets/js/main.js"></script>
-
 </body>
 
 </html>
